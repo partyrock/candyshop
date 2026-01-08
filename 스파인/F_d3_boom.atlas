@@ -1,0 +1,132 @@
+
+F_d3_boom.png
+size: 963,395
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_arm_l1
+  rotate: true
+  xy: 388, 2
+  size: 137, 167
+  orig: 137, 167
+  offset: 0, 0
+  index: -1
+b_arm_l2
+  rotate: false
+  xy: 388, 141
+  size: 199, 141
+  orig: 199, 141
+  offset: 0, 0
+  index: -1
+b_arm_r1
+  rotate: true
+  xy: 589, 115
+  size: 137, 167
+  orig: 137, 167
+  offset: 0, 0
+  index: -1
+b_arm_r2
+  rotate: false
+  xy: 636, 254
+  size: 199, 141
+  orig: 199, 141
+  offset: 0, 0
+  index: -1
+b_eyep_l1
+  rotate: false
+  xy: 901, 96
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1
+b_eyep_l2
+  rotate: false
+  xy: 901, 195
+  size: 62, 34
+  orig: 62, 34
+  offset: 0, 0
+  index: -1
+b_eyep_r2
+  rotate: false
+  xy: 901, 195
+  size: 62, 34
+  orig: 62, 34
+  offset: 0, 0
+  index: -1
+b_eyep_l3
+  rotate: false
+  xy: 901, 159
+  size: 62, 34
+  orig: 62, 34
+  offset: 0, 0
+  index: -1
+b_eyep_r3
+  rotate: false
+  xy: 901, 159
+  size: 62, 34
+  orig: 62, 34
+  offset: 0, 0
+  index: -1
+b_eyep_r1
+  rotate: false
+  xy: 832, 55
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 0, 9
+  size: 386, 386
+  orig: 386, 386
+  offset: 0, 0
+  index: -1
+ef_clap
+  rotate: false
+  xy: 723, 0
+  size: 100, 96
+  orig: 100, 96
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 388, 284
+  size: 246, 111
+  orig: 246, 111
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 832, 118
+  size: 67, 111
+  orig: 67, 111
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 758, 98
+  size: 154, 72
+  orig: 154, 72
+  offset: 0, 0
+  index: -1
+leg_l
+  rotate: false
+  xy: 837, 231
+  size: 92, 164
+  orig: 92, 164
+  offset: 0, 0
+  index: -1
+leg_r
+  rotate: true
+  xy: 557, 21
+  size: 92, 164
+  orig: 92, 164
+  offset: 0, 0
+  index: -1
+mou
+  rotate: true
+  xy: 931, 343
+  size: 52, 24
+  orig: 52, 24
+  offset: 0, 0
+  index: -1
